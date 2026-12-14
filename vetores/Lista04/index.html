@@ -1,0 +1,262 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Exercícios 04</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="scripts.js" defer></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="Questoes">
+
+            <h1>Lista de Exercícios 04</h1>
+            <hr>
+
+            <!-- QUESTÃO 01 -->
+
+            <h1>Questão 01 - Cadastro de Cidades</h1>
+
+            <h2>Cadastro das 10 cidades</h2>
+
+            <h3>Digite o nome das cidades:</h3>
+
+            <div class="campos">
+                <input type="text" id="cidade1" placeholder="Cidade 01">
+                <input type="text" id="cidade2" placeholder="Cidade 02">
+                <input type="text" id="cidade3" placeholder="Cidade 03">
+                <input type="text" id="cidade4" placeholder="Cidade 04">
+                <input type="text" id="cidade5" placeholder="Cidade 05">
+                <input type="text" id="cidade6" placeholder="Cidade 06">
+                <input type="text" id="cidade7" placeholder="Cidade 07">
+                <input type="text" id="cidade8" placeholder="Cidade 08">
+                <input type="text" id="cidade9" placeholder="Cidade 09">
+                <input type="text" id="cidade10" placeholder="Cidade 10">
+            </div>
+
+            <button onclick="cadastrarCidades()">Cadastrar cidades</button>
+
+            <hr>
+
+            <h2>Cidades cadastradas</h2>
+            <p id="resultadoCidades"></p>
+
+            <hr>
+
+            <h2>Primeira e última cidade</h2>
+            <p id="resultadoExtremos"></p>
+
+            <hr>
+
+            <h2>Verificar cidades repetidas</h2>
+            <p id="resultadoRepetidas"></p>
+
+            <hr>
+
+            <h2>Substituir cidade cadastrada</h2>
+
+            <h3>Digite o nome original:</h3>
+            <input type="text" id="NomeOriginal" placeholder="Nome da cidade atual">
+
+            <h3>Digite o novo nome:</h3>
+            <input type="text" id="NovoNome" placeholder="Novo nome da cidade">
+
+            <button onclick="trocarCidade()">Substituir cidade</button>
+
+            <h3>Resultado da substituição:</h3>
+            <p id="resultadoTroca"></p>
+
+            <hr>
+
+
+            <!-- QUESTÃO 02 -->
+
+            <h1>Questão 02 - Lista de Passageiros</h1>
+
+            <h2>Cadastro dos 10 passageiros</h2>
+
+            <h3>Digite os nomes:</h3>
+
+            <div class="campos">
+                <input type="text" id="passageiro1" placeholder="Passageiro 01">
+                <input type="text" id="passageiro2" placeholder="Passageiro 02">
+                <input type="text" id="passageiro3" placeholder="Passageiro 03">
+                <input type="text" id="passageiro4" placeholder="Passageiro 04">
+                <input type="text" id="passageiro5" placeholder="Passageiro 05">
+                <input type="text" id="passageiro6" placeholder="Passageiro 06">
+                <input type="text" id="passageiro7" placeholder="Passageiro 07">
+                <input type="text" id="passageiro8" placeholder="Passageiro 08">
+                <input type="text" id="passageiro9" placeholder="Passageiro 09">
+                <input type="text" id="passageiro10" placeholder="Passageiro 10">
+            </div>
+
+            <button onclick="cadastrarPassageiros()">Cadastrar passageiros</button>
+
+            <hr>
+
+            <h2>Pesquisar passageiro</h2>
+
+            <input type="text" id="nomePassageiro" placeholder="Nome do passageiro">
+            <button onclick="pesquisarPassageiro()">Pesquisar</button>
+
+            <p id="resultadoPassageiro"></p>
+
+            <hr>
+
+            <h2>Pesquisar pela primeira letra</h2>
+
+            <input type="text" id="letraPassageiro" placeholder="Digite uma letra">
+            <button onclick="buscarPorLetra()">Pesquisar</button>
+
+            <p id="resultadoLetra"></p>
+
+            <hr>
+
+            <h2>Passageiro com maior nome</h2>
+
+            <button onclick="maiorNome()">Mostrar maior nome</button>
+
+            <p id="resultadoMaiorNome"></p>
+
+            <hr>
+
+            <h2>Passageiros com nomes iniciados por vogal</h2>
+
+            <button onclick="contarVogais()">Contar passageiros</button>
+
+            <p id="resultadoVogais"></p>
+
+            <hr>
+
+
+            <!-- QUESTÃO 03 -->
+
+            <h1>Questão 03 - Cardápio de Restaurante</h1>
+
+            <h2>Cadastro dos 8 pratos</h2>
+
+            <h3>Digite os nomes dos pratos:</h3>
+
+            <div class="campos">
+                <input type="text" id="prato1" placeholder="Prato 01">
+                <input type="text" id="prato2" placeholder="Prato 02">
+                <input type="text" id="prato3" placeholder="Prato 03">
+                <input type="text" id="prato4" placeholder="Prato 04">
+                <input type="text" id="prato5" placeholder="Prato 05">
+                <input type="text" id="prato6" placeholder="Prato 06">
+                <input type="text" id="prato7" placeholder="Prato 07">
+                <input type="text" id="prato8" placeholder="Prato 08">
+            </div>
+
+            <button onclick="cadastrarPratos()">Cadastrar pratos</button>
+
+            <hr>
+
+            <h2>Pratos cadastrados</h2>
+
+            <button onclick="exibirPratos()">Exibir pratos</button>
+
+            <p id="resultadoPratos"></p>
+
+            <hr>
+
+            <h2>Pesquisar prato</h2>
+
+            <input type="text" id="nomePrato" placeholder="Nome do prato">
+            <button onclick="pesquisarPrato()">Pesquisar</button>
+
+            <p id="resultadoPesquisaPrato"></p>
+
+            <hr>
+
+            <h2>Substituir prato</h2>
+
+            <input type="text" id="pratoOriginal" placeholder="Nome original">
+            <input type="text" id="pratoNovo" placeholder="Novo nome">
+
+            <button onclick="trocarPrato()">Substituir prato</button>
+
+            <p id="resultadoTrocaPrato"></p>
+
+            <hr>
+
+            <h2>Pratos em ordem inversa</h2>
+
+            <button onclick="exibirPratosInverso()">Exibir ordem inversa</button>
+
+            <p id="resultadoInversoPratos"></p>
+
+            <hr>
+
+
+            <!-- QUESTÃO 04 -->
+
+            <h1>Questão 04 - Playlist de Músicas</h1>
+
+            <h2>Cadastro das 10 músicas</h2>
+
+            <h3>Digite os nomes das músicas:</h3>
+
+            <div class="campos">
+                <input type="text" id="musica1" placeholder="Música 01">
+                <input type="text" id="musica2" placeholder="Música 02">
+                <input type="text" id="musica3" placeholder="Música 03">
+                <input type="text" id="musica4" placeholder="Música 04">
+                <input type="text" id="musica5" placeholder="Música 05">
+                <input type="text" id="musica6" placeholder="Música 06">
+                <input type="text" id="musica7" placeholder="Música 07">
+                <input type="text" id="musica8" placeholder="Música 08">
+                <input type="text" id="musica9" placeholder="Música 09">
+                <input type="text" id="musica10" placeholder="Música 10">
+            </div>
+
+            <button onclick="cadastrarMusicas()">Cadastrar músicas</button>
+
+            <hr>
+
+            <h2>Playlist cadastrada</h2>
+
+            <button onclick="exibirMusicas()">Exibir músicas</button>
+
+            <p id="resultadoMusicas"></p>
+
+            <hr>
+
+            <h2>Playlist em ordem inversa</h2>
+
+            <button onclick="exibirMusicasInverso()">Exibir ordem inversa</button>
+
+            <p id="resultadoMusicasInverso"></p>
+
+            <hr>
+
+            <h2>Pesquisar música</h2>
+
+            <input type="text" id="nomeMusica" placeholder="Nome da música">
+            <button onclick="pesquisarMusica()">Pesquisar</button>
+
+            <p id="resultadoPesquisaMusica"></p>
+
+            <hr>
+
+            <h2>Top 3 músicas</h2>
+
+            <button onclick="topTres()">Mostrar Top 3</button>
+
+            <p id="resultadoTop3"></p>
+
+            <hr>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

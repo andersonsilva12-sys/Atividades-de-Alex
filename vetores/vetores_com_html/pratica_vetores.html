@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prática JavaScript</title>
+    <link rel="stylesheet" href="pratica_vetores.css">
+    <script src="pratica_vetores.js" defer></script>
+</head>
+<body>
+
+    
+    <header>
+        <h1>Laboratório JavaScript</h1>
+        <p>Pratique estruturas de repetição e vetores.</p>
+    </header>
+
+    <main>
+        <section class="painel">
+            <h2>Exercícios disponíveis</h2>
+
+            <div class="questoes">
+                <button onclick="selecionarQuestao(1)">Questão 01</button>
+                <button onclick="selecionarQuestao(2)">Questão 02</button>
+            </div>
+
+            <div class="enunciado">
+                <span id="numero">QUESTÃO 01</span>
+
+                <h2 id="titulo">Cadastro de nomes</h2>
+
+                <p id="descricao">
+                    Crie um vetor para armazenar 5 nomes.
+                    Utilize prompt() para solicitar os nomes ao usuário.
+                    Ao finalizar, apresente o primeiro e o último nome digitado.
+                </p>
+
+                <div class="dica">
+                    <strong>Dica:</strong>
+                    <span id="dica">
+                        Utilize push() para adicionar os nomes ao vetor.
+                    </span>
+                </div>
+
+                <button class="iniciar" onclick="iniciarQuestao()">
+                    Iniciar exercício
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Laboratório de Estudos • JavaScript</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,114 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101820;
+    color: #f1f5f9;
+    min-height: 100vh;
+}
+
+header {
+    text-align: center;
+    padding: 45px 20px;
+    background: #172633;
+    border-bottom: 1px solid #263b4d;
+}
+
+header h1 {
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #94a3b8;
+}
+
+main {
+    width: 90%;
+    max-width: 850px;
+    margin: 40px auto;
+}
+
+.painel {
+    background: #172633;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #263b4d;
+}
+
+.painel h2 {
+    margin-bottom: 20px;
+}
+
+.questoes {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 7px;
+    background: #263b4d;
+    color: white;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #0ea5e9;
+}
+
+.enunciado {
+    background: #101820;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+#numero {
+    color: #38bdf8;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.enunciado h2 {
+    margin-top: 12px;
+}
+
+.enunciado p {
+    color: #cbd5e1;
+    line-height: 1.7;
+}
+
+.dica {
+    background: #1e3444;
+    padding: 15px;
+    margin: 20px 0;
+    border-left: 4px solid #38bdf8;
+    border-radius: 5px;
+}
+
+.dica strong {
+    color: #38bdf8;
+}
+
+.iniciar {
+    background: #0284c7;
+    font-weight: bold;
+}
+
+.instrucoes {
+    margin-top: 25px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #64748b;
+}
